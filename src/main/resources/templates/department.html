@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Departments</title>
+</head>
+<body>
+
+<h1>Department List</h1>
+
+<table border="1">
+    <tr>
+        <th>Dept No</th>
+        <th>Dept Name</th>
+    </tr>
+    <tr th:each="dept : ${department}">
+        <td th:text="${dept.deptNo}"></td>
+        <td th:text="${dept.deptName}"></td>
+    </tr>
+</table>
+
+</body>
+</html>
